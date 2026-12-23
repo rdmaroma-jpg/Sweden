@@ -1,0 +1,13 @@
+För få tal (t.ex. avbryter innan 7 tal är inmatade): Eftersom inmatningen styrs av while 
+len(anvandartal) < 7 går det inte att slutföra programmet med färre än 7 giltiga tal; 
+programmet fortsätter fråga efter nästa tal tills alla 7 är registrerade (eller avslutas med KeyboardInterrupt om man tvångsavslutar).
+
+För många tal (t.ex. försöker ange fler än 7 tal eller skriver mellanslagseparerade tal på en rad):
+ Fler än 7 tal accepteras inte eftersom loopen stannar vid 7 godkända tal. Om man skriver flera tal på samma rad (t.ex. 1 2 3) 
+ misslyckas int() med ValueError och programmet ber om ett enskilt heltal igen.
+
+Text i stället för tal (t.ex. hej eller tom inmatning): int() kastar ValueError, som fångas utan krasch.
+ Programmet skriver ut ett tydligt felmeddelande och låter användaren mata in samma Tal n på nytt.
+
+Tal utanför intervallet (t.ex. 0, -5, 60): Villkoret tal < 1 or tal > 50 fångar värdet,
+ skriver ut ett felmeddelande och låter användaren försöka igen utan att dubblett- eller räknefel uppstår.
